@@ -51,7 +51,7 @@ Los **726 monstruos** tienen retrato disponible sin conexión en la ficha, el be
 
 ## Comprobaciones para el siguiente cambio
 
-1. Al abrir la página sin hash se selecciona **Gem Slime**. La primera pareja es **Gold Slime + Golden Pearl Slime** y la segunda, **Gold Angel Slime + Gem Jamboree**. También aparece la recompensa por **100 minimedallas**.
+1. Al abrir la página sin hash se selecciona **Slime**. Abre **Gem Slime** para comprobar que la primera pareja es **Gold Slime + Golden Pearl Slime** y la segunda, **Gold Angel Slime + Gem Jamboree**. También aparece la recompensa por **100 minimedallas**.
 2. Abre **Gold Slime** y comprueba que salen **Metal Slime** y **Gold Golem**. Prueba **Expandir ramas** y **Contraer** y comprueba que las referencias circulares quedan señaladas.
 3. Busca **Bad Egg** y cambia entre sus tres recetas. Busca **Ramia** y cambia el segundo ingrediente a **Starkers**.
 4. Abre **Pearl Slime**, pulsa **Ver la familia** y comprueba que el bestiario se filtra por **Material**.

@@ -10,7 +10,7 @@ const portraitSources = [
 const portraitById = new Map(portraitSources.flatMap(source => source.ids.map(id => [id, source])));
 const favicon = document.querySelector('link[rel="icon"]');
 const defaultFavicon = { href: favicon.getAttribute("href"), type: favicon.type };
-const defaultId = "gem-slime";
+const defaultId = "slime";
 const languageKey = "atlas-language";
 const ownedKey = "atlas-owned:";
 const translations = new WeakMap();

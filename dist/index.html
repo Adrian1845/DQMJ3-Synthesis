@@ -11,6 +11,17 @@
   <script defer src="data.js"></script>
   <script defer src="locales.js"></script>
   <script defer src="app.js"></script>
+  <script>
+    if (location.protocol === "https:") {
+      window.va = window.va || function () {
+        (window.vaq = window.vaq || []).push(arguments);
+      };
+      const analytics = document.createElement("script");
+      analytics.src = "/_vercel/insights/script.js";
+      analytics.async = true;
+      document.head.append(analytics);
+    }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main" data-copy="skip">Skip to the synthesis tree</a>

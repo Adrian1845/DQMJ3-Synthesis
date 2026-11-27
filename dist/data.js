@@ -814,7 +814,7 @@ window.ATLAS_DATA = {
 {"id":"leokid","name":"Leokid","family":"WONDER","rank":"S","row":737,"recipes":[],"notes":"Event","status":"unobtainable"},
 {"id":"rigor-mortex","name":"Rigor Mortex","family":"WONDER","rank":"SS","row":738,"recipes":[[["Leonyx"],["Ruin"],["Sagittar"],["Slime Cancer"]]],"status":"unique"},
 {"id":"timelord-omega-rolex","name":"Timelord Omega Rolex","family":"WONDER","rank":"SS","row":739,"recipes":[],"notes":"Event","status":"unobtainable"},
-{"id":"beastly-baboor","name":"Beastly Baboor","family":"WONDER","rank":"SS","row":740,"recipes":[[["Leonyx"],["Ace of Spades"],["Liquid Metal Slime"],["Grandpa Pipit"]]],"status":"unique"},
+{"id":"beastly-baboor","name":"Beastly Baboor","family":"WONDER","rank":"SS","row":740,"recipes":[[["Leonyx"],["Ace of Spades"],["Liquid Metal Slime King"],["Grandpa Pipit"]]],"status":"unique"},
 {"id":"baboodread","name":"Baboodread","family":"WONDER","rank":"SS","row":741,"recipes":[[["Beastly Baboor"],["King Teeny Sanguini"]]],"status":"unique"},
 {"id":"tiko","name":"Tiko","family":"WONDER","rank":"S","row":742,"recipes":[],"notes":"Event","status":"unobtainable"},
 {"id":"krilly","name":"Krilly","family":"WONDER","rank":"S","row":743,"recipes":[],"notes":"Event","status":"unobtainable"},

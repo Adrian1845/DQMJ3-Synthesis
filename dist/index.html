@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10111c">
+  <meta name="description" content="Explore synthesis recipes and monster family trees in Dragon Quest Monsters Joker 3 Professional.">
+  <title>Synthesis Atlas · DQMJ3 Professional</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data.js"></script>
+  <script defer src="locales.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-copy="skip">Skip to the synthesis tree</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#gem-slime">
+        <span class="brand-gem" aria-hidden="true"></span>
+        <span><strong data-copy="atlas">Synthesis Atlas</strong><small>DQMJ3 Professional</small></span>
+      </a>
+      <div class="topbar-actions">
+        <a class="source-link" href="https://docs.google.com/spreadsheets/d/1k0of6tzFyWNZJu2j9y4jkW6B-HXpEsSKYTFQu9DIK5g/edit?gid=0" target="_blank" rel="noopener" data-copy="source">Original spreadsheet</a>
+        <label class="language-control">
+          <span class="sr-only" data-copy="language">Language</span>
+          <span class="select-shell">
+            <select id="language">
+              <option value="es" lang="es">Español</option>
+              <option value="en" lang="en" selected>English</option>
+            </select>
+          </span>
+        </label>
+      </div>
+    </div>
+  </header>
+  <div class="layout">
+    <aside class="sidebar" aria-labelledby="bestiary-title">
+      <div class="bestiary-title">
+        <h2 id="bestiary-title" data-copy="bestiary">Bestiary</h2>
+        <span id="catalog-size"></span>
+      </div>
+      <label class="search">
+        <span class="search-icon" aria-hidden="true"></span>
+        <span class="sr-only" data-copy="search">Search for a monster</span>
+        <input type="search" id="search" placeholder="Search monsters…" autocomplete="off" aria-controls="bestiary-list">
+        <kbd aria-hidden="true">/</kbd>
+      </label>
+      <button class="button mobile-catalog" id="mobile-catalog" type="button" aria-expanded="false" aria-controls="bestiary-controls"><span data-copy="explore">Browse the bestiary</span> <span class="chevron" aria-hidden="true"></span></button>
+      <div class="bestiary-controls" id="bestiary-controls">
+        <div class="select-shell family-filter">
+          <select id="family-filter" aria-label="Filter by family">
+            <option value="" data-copy="allFamilies">All families</option>
+          </select>
+        </div>
+        <div class="bestiary-status">
+          <p id="search-status" role="status"></p>
+          <p id="collection-count" role="status"></p>
+        </div>
+        <ul class="bestiary-list" id="bestiary-list"></ul>
+      </div>
+    </aside>
+    <main id="main" class="main">
+      <h1 data-copy="tree">Synthesis tree</h1>
+      <div id="monster-view"></div>
+      <noscript>Enable JavaScript to explore the synthesis tree.</noscript>
+    </main>
+  </div>
+</body>
+</html>
